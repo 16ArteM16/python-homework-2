@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+downloads/
+work/
+*.pyc
+dataset_1.zip
+transactions.csv
+hw2.docx
